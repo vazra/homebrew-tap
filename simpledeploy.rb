@@ -5,21 +5,21 @@
 class Simpledeploy < Formula
   desc "Lightweight deployment manager for Docker Compose apps"
   homepage "https://github.com/vazra/simpledeploy"
-  version "1.4.7"
+  version "1.4.8"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/vazra/simpledeploy/releases/download/v1.4.7/simpledeploy_1.4.7_darwin_amd64.tar.gz"
-      sha256 "f24c30dd85a82d7f0942979dcbad98efa72b2b39b2e3b3cca98039a4cac9de70"
+      url "https://github.com/vazra/simpledeploy/releases/download/v1.4.8/simpledeploy_1.4.8_darwin_amd64.tar.gz"
+      sha256 "887659463b70e5207bf13e0b65df891b05c0837043f225569506ff89653f89b3"
 
       define_method(:install) do
         bin.install "simpledeploy"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/vazra/simpledeploy/releases/download/v1.4.7/simpledeploy_1.4.7_darwin_arm64.tar.gz"
-      sha256 "79f58956504cd5c3a6d583384f820c88ad28f74821082fceb634379ac329f89a"
+      url "https://github.com/vazra/simpledeploy/releases/download/v1.4.8/simpledeploy_1.4.8_darwin_arm64.tar.gz"
+      sha256 "f4146cd153d18fce45cbe580bcdc4e4f4c14af131f9b15f9e191292d47f69ee3"
 
       define_method(:install) do
         bin.install "simpledeploy"
@@ -29,15 +29,15 @@ class Simpledeploy < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/vazra/simpledeploy/releases/download/v1.4.7/simpledeploy_1.4.7_linux_amd64.tar.gz"
-      sha256 "c5ffe509fa40842eb092257f51afa4f405132f1aa19ae302c66dd695a7bb2ede"
+      url "https://github.com/vazra/simpledeploy/releases/download/v1.4.8/simpledeploy_1.4.8_linux_amd64.tar.gz"
+      sha256 "a8bc3093fd6d12d170140c5bdbd3155f459d4d33bbdd5512cc037639d80eba50"
       define_method(:install) do
         bin.install "simpledeploy"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/vazra/simpledeploy/releases/download/v1.4.7/simpledeploy_1.4.7_linux_arm64.tar.gz"
-      sha256 "0a27c4f10b1dbf150820acf99ca36fc52e69cdf273826efb4722ca29380c180b"
+      url "https://github.com/vazra/simpledeploy/releases/download/v1.4.8/simpledeploy_1.4.8_linux_arm64.tar.gz"
+      sha256 "be0ab0a58d4920b720ff50b7895b2becca11750d26d6b244e0e157567ce12932"
       define_method(:install) do
         bin.install "simpledeploy"
       end
